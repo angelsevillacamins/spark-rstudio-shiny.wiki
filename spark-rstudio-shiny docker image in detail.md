@@ -175,7 +175,7 @@ To avoid that, java is limited to 4GB as well as each worker in the worker.conf 
   RUN echo "_JAVA_OPTIONS=-Xmx4g" >> /etc/R/Renviron.site
   ```
   
-12. Configuration files for Supervisor, go [here](https://docs.docker.com/engine/admin/using_supervisord/) for more details.
+12. Configuration files for Supervisor, go to [here](https://docs.docker.com/engine/admin/using_supervisord/) for more details.
   ```sh
   ## Add conf files [to be used by supervisord for running spark master/worker]
   COPY master.conf /opt/conf/master.conf
